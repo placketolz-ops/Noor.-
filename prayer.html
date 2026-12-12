@@ -1,0 +1,52 @@
+<!-- NOOR-NEW-VERSION | النسخة الجديدة الصح - نزّل من هنا -->
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مواعيد الصلاة | نور</title><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/themes.css"><link rel="stylesheet" href="../css/responsive.css"><link rel="icon" href="../favicon.png"><link rel="manifest" href="../manifest.webmanifest"><meta name="theme-color" content="#07110f"><style>
+:root{--bg:#07110f;--bg2:#0b1f1a;--card:#122b24;--gold:#c9a86a;--gold2:#e8d5a3;--teal:#2dd4bf;--text:#f5efe0;--muted:#a8b8ae;--line:#234a3e}
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Tahoma,sans-serif;background:var(--bg);color:var(--text);direction:rtl}
+body.light{--bg:#fdf8ec;--bg2:#fff;--card:#fff;--text:#1a2b25;--muted:#5a6b62;--line:#e6dcc0}
+header{position:sticky;top:0;z-index:10;background:rgba(7,17,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+body.light header{background:rgba(255,255,255,.92)}
+.top{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;max-width:1100px;margin:auto}
+.logo{display:flex;gap:10px;align-items:center;font-weight:800;font-size:22px}
+.logo img{width:42px;height:42px;border-radius:12px;object-fit:cover}
+.logo small{display:block;font-size:12px;color:var(--gold);font-weight:400}
+nav{display:flex;gap:6px;flex-wrap:wrap}nav a{color:var(--text);text-decoration:none;padding:8px 12px;border-radius:999px;font-size:14px}nav a.active,nav a:hover{background:var(--card);color:var(--gold2)}
+main{max-width:1100px;margin:auto;padding:16px}
+.hero{background:linear-gradient(135deg,#0e2e26,#123a3a 55%,#1a3a2a);border:1px solid var(--line);border-radius:22px;padding:26px;position:relative;overflow:hidden}
+body.light .hero{background:linear-gradient(135deg,#0e2e26,#14524a);color:#fdf8ec}
+.hero h1{margin:0 0 8px;font-size:34px}.hero p{color:#d8e8dd;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.card h3{margin:0 0 8px;color:var(--gold2)} .card p{color:var(--muted);margin:0;line-height:1.8}
+.btn{display:inline-block;background:var(--gold);color:#1a1206;border:0;padding:11px 18px;border-radius:999px;font-weight:700;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
+input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--text);font-family:inherit}
+label{font-size:13px;color:var(--muted);display:block;margin:12px 0 6px}
+.verse{font-size:22px;line-height:2.1;text-align:center;padding:18px}
+.big{font-size:52px;font-weight:800;text-align:center;line-height:1.2}
+.center{text-align:center}.muted{color:var(--muted);font-size:14px;line-height:1.8}
+.list{display:grid;gap:10px}.item{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px;cursor:pointer}
+.item:hover{border-color:var(--gold)}
+.prayer-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed var(--line)}
+footer{max-width:1100px;margin:30px auto;padding:18px;text-align:center;color:var(--muted);border-top:1px solid var(--line)}
+.bottomnav{display:none}
+@media(max-width:760px){nav{display:none}.bottomnav{display:flex;position:fixed;bottom:0;left:0;right:0;background:var(--bg2);border-top:1px solid var(--line);z-index:20} .bottomnav a{flex:1;text-align:center;padding:12px 4px;color:var(--text);text-decoration:none;font-size:12px} .bottomnav a.active{color:var(--gold2)} main{padding-bottom:90px} .hero h1{font-size:26px}}
+.quran-text{font-size:24px;line-height:2.2;text-align:justify}
+</style></head>
+<body><header><div class="top"><div class="logo"><img src="../assets/icons/icon-512.png" alt="نور"><div>نور<small>مساحة للقرآن والذكر والتعلّم</small></div></div><nav><a href="../index.html" class="">الرئيسية</a><a href="../pages/quran.html" class="">القرآن</a><a href="../pages/prayer.html" class="active">الصلاة</a><a href="../pages/adhkar.html" class="">الأذكار</a><a href="../pages/hadith.html" class="">الحديث</a><a href="../pages/tasbeeh.html" class="">السبحة</a><a href="../pages/qibla.html" class="">القبلة</a><a href="../pages/education.html" class="">التعلم</a><a href="../pages/activities.html" class="">الأنشطة</a><a href="../pages/settings.html" class="">الإعدادات</a></nav><button class="btn ghost" onclick="toggleTheme()">الوضع الفاتح / الداكن</button></div></header>
+<main><h1>🕌 مواعيد الصلاة</h1><div class="card"><h3 id="nextPrayer">جارٍ التحميل...</h3><div id="prayerList"></div><p class="muted"><span id="hijriDate"></span> • <span id="gregDate"></span></p><p class="muted">المدينة الافتراضية: المنصورة، مصر. لتغيير المدينة، استخدم API Aladhan في الإعدادات القادمة.</p></div></main><div class="bottomnav"><a href="../index.html" class="">الرئيسية</a><a href="../pages/quran.html" class="">القرآن</a><a href="../pages/prayer.html" class="active">الصلاة</a><a href="../pages/adhkar.html" class="">الأذكار</a><a href="../pages/hadith.html" class="">الحديث</a></div>
+<footer>مع تحيات صانع الموقع عمر الوكيل ❤ صنع بكل حب لخدمة المسلمين<br><span class="muted">نص القرآن من مصدر موثوق AlQuran Cloud - مواعيد الصلاة من Aladhan API</span></footer>
+<script>
+const $=s=>document.querySelector(s);
+function toggleTheme(){document.body.classList.toggle('light');localStorage.setItem('noor-theme',document.body.classList.contains('light')?'light':'dark')}
+if(localStorage.getItem('noor-theme')==='light')document.body.classList.add('light');
+async function loadVerse(){try{const r=await fetch('https://api.alquran.cloud/v1/ayah/random');const j=await r.json();$('#dailyVerse').textContent=j.data.text;$('#dailyVerseRef').textContent='سورة '+j.data.surah.englishName+' - آية '+j.data.numberInSurah;}catch(e){$('#dailyVerse').textContent='﴿ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾';$('#dailyVerseRef').textContent='سورة الرعد - آية 28';}}
+async function loadPrayer(){try{const r=await fetch('https://api.aladhan.com/v1/timingsByCity?city=Mansoura&country=Egypt&method=5');const j=await r.json();const t=j.data.timings;const rows=[['الفجر',t.Fajr],['الشروق',t.Sunrise],['الظهر',t.Dhuhr],['العصر',t.Asr],['المغرب',t.Maghrib],['العشاء',t.Isha]];$('#prayerList').innerHTML=rows.map(x=>'<div class="prayer-row"><span>'+x[0]+'</span><b dir="ltr">'+x[1]+'</b></div>').join('');$('#nextPrayer').textContent='مواعيد اليوم - المنصورة';$('#hijriDate').textContent=j.data.date.hijri.day+' '+j.data.date.hijri.month.ar+' '+j.data.date.hijri.year+' هـ';$('#gregDate').textContent=j.data.date.gregorian.day+' '+j.data.date.gregorian.month.en+' '+j.data.date.gregorian.year;}catch(e){$('#prayerList').innerHTML='<p class="muted">تعذر تحميل المواعيد، تحقق من الإنترنت.</p>';}}
+let count=0;function tasbeeh(){count++;$('#tasbeehCount').textContent=count;localStorage.setItem('noor-tasbeeh',count)}
+function resetTasbeeh(){count=0;$('#tasbeehCount').textContent=0}
+async function searchQuran(){const q=$('#qInput').value.trim();if(!q)return;$('#qResult').innerHTML='جارٍ البحث...';try{const r=await fetch('https://api.alquran.cloud/v1/search/'+encodeURIComponent(q)+'/all/ar');const j=await r.json();const list=(j.data.matches||[]).slice(0,20);$('#qResult').innerHTML=list.length?list.map(m=>'<div class="item"><div class="quran-text">'+m.text+'</div><div class="muted">'+m.surah.englishName+' - آية '+m.numberInSurah+'</div></div>').join(''):'<p class="muted">لا توجد نتائج</p>';}catch(e){$('#qResult').innerHTML='<p class="muted">تعذر البحث، تحقق من الإنترنت.</p>';}}
+async function loadSurah(){const n=$('#surahSelect').value;try{const r=await fetch('https://api.alquran.cloud/v1/surah/'+n);const j=await r.json();$('#surahText').innerHTML=j.data.ayahs.map(a=>'<span>'+a.text+' <b style="color:var(--gold)">﴿'+a.numberInSurah+'﴾</b> </span>').join('');localStorage.setItem('noor-last', 'سورة '+j.data.name+' - '+j.data.englishName);$('#lastPos').textContent=localStorage.getItem('noor-last');}catch(e){$('#surahText').innerHTML='تعذر التحميل';}}
+function loadLast(){const v=localStorage.getItem('noor-last');if(v&&$('#lastPos'))$('#lastPos').textContent=v;const c=localStorage.getItem('noor-tasbeeh');if(c){count=+c;const el=$('#tasbeehCount');if(el)el.textContent=c;}}
+document.addEventListener('DOMContentLoaded',()=>{loadVerse();loadPrayer();loadLast();});
+function calcQibla(){const lat=parseFloat($('#qLat').value),lng=parseFloat($('#qLng').value);if(isNaN(lat)||isNaN(lng)){ $('#qiblaResult').textContent='اكتب خط العرض وخط الطول';return;}const kaabaLat=21.4225,kaabaLng=39.8262;const rad=Math.PI/180;const dLng=(kaabaLng-lng)*rad;const y=Math.sin(dLng)*Math.cos(kaabaLat*rad);const x=Math.cos(lat*rad)*Math.sin(kaabaLat*rad)-Math.sin(lat*rad)*Math.cos(kaabaLat*rad)*Math.cos(dLng);let brng=(Math.atan2(y,x)/rad+360)%360;$('#qiblaResult').textContent='اتجاه القبلة تقريباً: '+brng.toFixed(1)+' درجة من الشمال';}
+</script><script src="../js/app.js"></script><script src="../js/prayer.js"></script><script src="../js/quran.js"></script><script src="../js/tasbeeh.js"></script><script src="../js/qibla.js"></script><script src="../js/storage.js"></script><script src="../js/navigation.js"></script><script src="../js/settings.js"></script><script src="../js/adhkar.js"></script><script src="../js/hadith.js"></script></body></html>

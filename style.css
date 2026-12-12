@@ -1,0 +1,32 @@
+
+:root{--bg:#07110f;--bg2:#0b1f1a;--card:#122b24;--gold:#c9a86a;--gold2:#e8d5a3;--teal:#2dd4bf;--text:#f5efe0;--muted:#a8b8ae;--line:#234a3e}
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Tahoma,sans-serif;background:var(--bg);color:var(--text);direction:rtl}
+body.light{--bg:#fdf8ec;--bg2:#fff;--card:#fff;--text:#1a2b25;--muted:#5a6b62;--line:#e6dcc0}
+header{position:sticky;top:0;z-index:10;background:rgba(7,17,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+body.light header{background:rgba(255,255,255,.92)}
+.top{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;max-width:1100px;margin:auto}
+.logo{display:flex;gap:10px;align-items:center;font-weight:800;font-size:22px}
+.logo img{width:42px;height:42px;border-radius:12px;object-fit:cover}
+.logo small{display:block;font-size:12px;color:var(--gold);font-weight:400}
+nav{display:flex;gap:6px;flex-wrap:wrap}nav a{color:var(--text);text-decoration:none;padding:8px 12px;border-radius:999px;font-size:14px}nav a.active,nav a:hover{background:var(--card);color:var(--gold2)}
+main{max-width:1100px;margin:auto;padding:16px}
+.hero{background:linear-gradient(135deg,#0e2e26,#123a3a 55%,#1a3a2a);border:1px solid var(--line);border-radius:22px;padding:26px;position:relative;overflow:hidden}
+body.light .hero{background:linear-gradient(135deg,#0e2e26,#14524a);color:#fdf8ec}
+.hero h1{margin:0 0 8px;font-size:34px}.hero p{color:#d8e8dd;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.card h3{margin:0 0 8px;color:var(--gold2)} .card p{color:var(--muted);margin:0;line-height:1.8}
+.btn{display:inline-block;background:var(--gold);color:#1a1206;border:0;padding:11px 18px;border-radius:999px;font-weight:700;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
+input,select,textarea{width:100%;padding:12px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--text);font-family:inherit}
+label{font-size:13px;color:var(--muted);display:block;margin:12px 0 6px}
+.verse{font-size:22px;line-height:2.1;text-align:center;padding:18px}
+.big{font-size:52px;font-weight:800;text-align:center;line-height:1.2}
+.center{text-align:center}.muted{color:var(--muted);font-size:14px;line-height:1.8}
+.list{display:grid;gap:10px}.item{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px;cursor:pointer}
+.item:hover{border-color:var(--gold)}
+.prayer-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed var(--line)}
+footer{max-width:1100px;margin:30px auto;padding:18px;text-align:center;color:var(--muted);border-top:1px solid var(--line)}
+.bottomnav{display:none}
+@media(max-width:760px){nav{display:none}.bottomnav{display:flex;position:fixed;bottom:0;left:0;right:0;background:var(--bg2);border-top:1px solid var(--line);z-index:20} .bottomnav a{flex:1;text-align:center;padding:12px 4px;color:var(--text);text-decoration:none;font-size:12px} .bottomnav a.active{color:var(--gold2)} main{padding-bottom:90px} .hero h1{font-size:26px}}
+.quran-text{font-size:24px;line-height:2.2;text-align:justify}

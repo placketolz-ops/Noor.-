@@ -1,0 +1,3 @@
+/* NOOR responsive */
+@media(max-width:760px){nav{display:none}.bottomnav{display:flex}main{padding-bottom:90px}.hero h1{font-size:26px}}
+@media(min-width:761px){.bottomnav{display:none}}

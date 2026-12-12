@@ -1,0 +1,50 @@
+[
+  {
+    "number": 1,
+    "name": "الفاتحة",
+    "englishName": "Al-Fatiha",
+    "ayahs": 7
+  },
+  {
+    "number": 2,
+    "name": "البقرة",
+    "englishName": "Al-Baqara",
+    "ayahs": 286
+  },
+  {
+    "number": 3,
+    "name": "آل عمران",
+    "englishName": "Aal-E-Imran",
+    "ayahs": 200
+  },
+  {
+    "number": 36,
+    "name": "يس",
+    "englishName": "Ya-Sin",
+    "ayahs": 83
+  },
+  {
+    "number": 67,
+    "name": "الملك",
+    "englishName": "Al-Mulk",
+    "ayahs": 30
+  },
+  {
+    "number": 112,
+    "name": "الإخلاص",
+    "englishName": "Al-Ikhlas",
+    "ayahs": 4
+  },
+  {
+    "number": 113,
+    "name": "الفلق",
+    "englishName": "Al-Falaq",
+    "ayahs": 5
+  },
+  {
+    "number": 114,
+    "name": "الناس",
+    "englishName": "An-Nas",
+    "ayahs": 6
+  }
+]

@@ -1,0 +1,1 @@
+let count=+(localStorage.getItem('noor-tasbeeh')||0);function tasbeeh(){count++;const el=document.getElementById('tasbeehCount');if(el)el.textContent=count;localStorage.setItem('noor-tasbeeh',count)}function resetTasbeeh(){count=0;const el=document.getElementById('tasbeehCount');if(el)el.textContent=0;localStorage.setItem('noor-tasbeeh',0)}
